@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35303.130
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "M06 HW Strategy", "M06 Domashnyeye zadaniye\M06 HW Strategy.csproj", "{CBAFC7EA-1AF4-470F-9B5A-F0594B1C3046}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "M06 HW Observer", "M06 HW Observer\M06 HW Observer.csproj", "{B5315952-EB41-46A1-9EE5-ED4ADF6251DE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CBAFC7EA-1AF4-470F-9B5A-F0594B1C3046}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CBAFC7EA-1AF4-470F-9B5A-F0594B1C3046}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CBAFC7EA-1AF4-470F-9B5A-F0594B1C3046}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CBAFC7EA-1AF4-470F-9B5A-F0594B1C3046}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B5315952-EB41-46A1-9EE5-ED4ADF6251DE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B5315952-EB41-46A1-9EE5-ED4ADF6251DE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B5315952-EB41-46A1-9EE5-ED4ADF6251DE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B5315952-EB41-46A1-9EE5-ED4ADF6251DE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1780CA54-4BCF-4104-BE3C-BDE24B32E714}
+	EndGlobalSection
+EndGlobal
